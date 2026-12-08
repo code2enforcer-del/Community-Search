@@ -1,7 +1,7 @@
 {
-  "Url": "https://github.com/code2enforcer-del/Community-Search/releases/download/v7.0/websites.zip",
+  "Sha256": "0E78A66383E8D173070F0172ADCEC87EB59039590A8F92F1280BECC9203412D8",
+  "Version": 2,
+  "BrowserVersion": "7.0",
   "BrowserUrl": "",
-  "Sha256": "82737009126706C045DFD02E18746289D74E4C42BD717D85610793AB2EB5E304",
-  "Version": 1,
-  "BrowserVersion": "7.0"
+  "Url": "https://github.com/code2enforcer-del/Community-Search/releases/download/apps-v2/websites.zip"
 }
